@@ -1,0 +1,10 @@
+package com.example.booking_service.dto;
+
+import lombok.Data;
+
+@Data
+public class TrainInfoAdminDTO {
+    private String trainNumber;
+    private String source;
+    private String destination;
+}
