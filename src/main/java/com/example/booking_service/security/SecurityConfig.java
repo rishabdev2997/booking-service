@@ -20,7 +20,7 @@ public class SecurityConfig {
         http
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/actuator/**").permitAll() // health checks, actuator public (optional)
+                        .requestMatchers("/actuator/**", "/ping").permitAll() // health checks, actuator public (optional)
                         .requestMatchers("/api/v1/bookings/**").authenticated() // All booking endpoints: JWT required
                         .anyRequest().permitAll()
                 )

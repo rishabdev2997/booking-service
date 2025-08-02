@@ -1,5 +1,6 @@
 E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\BookingServiceApplication.java
 E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\controller\BookingController.java
+E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\controller\HealthController.java
 E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\dto\BookingAdminViewDTO.java
 E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\dto\BookingRequestDTO.java
 E:\Rishab\Deploying\train-booking-system\booking-service\booking_service\src\main\java\com\example\booking_service\dto\TrainInfoAdminDTO.java

@@ -13,4 +13,5 @@ com\example\booking_service\dto\UserProfileAdminDTO.class
 com\example\booking_service\controller\BookingController.class
 com\example\booking_service\service\BookingServiceImpl.class
 com\example\booking_service\model\BookingStatus.class
+com\example\booking_service\controller\HealthController.class
 com\example\booking_service\model\Booking.class
